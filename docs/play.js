@@ -7,7 +7,7 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const spots = [[5,5],[14,8],[16,16],[16,16],[16,16],[16,16],[16,16],[5,5],[5,5],[7,24],[16,16],[16,16],[16,16],[16,16],[16,8],[13,9],[13,9]];
 const choices = Array.from(preview.querySelectorAll('.choice'));
 const names = Array.from(menu.querySelectorAll('.choice'), b=>b.title);
-let current = 0, frameID, over = false, lastMode = 'dark', requestMode = 0;
+let current = 0, active = 0, frameID, over = false, lastMode = 'dark', requestMode = 0;
 const sprite = {};
 for(const name of ['dark','light']){
   const img = new Image();
@@ -20,12 +20,12 @@ function cell(n){
 }
 function animate(){
   cancelAnimationFrame(frameID);
-  cell(current);
-  if(![6,7].includes(current) || reduced.matches || !over || document.hidden)return;
+  cell(active);
+  if(![6,7].includes(active) || reduced.matches || !over || document.hidden)return;
   let previous=-1;
   function draw(now) {
     const f = Math.floor((now%1000)*30/1000);
-    if(f!==previous)cell(f===0?current:(current===6?16:45)+f);
+    if(f!==previous)cell(f===0?active:(active===6?16:45)+f);
     previous=f;
     frameID=requestAnimationFrame(draw);
   }
@@ -43,17 +43,23 @@ function gallery(show){
     menu.querySelector('[aria-pressed=true]').focus({preventScroll:true});
   }
 }
+function showShape(n){
+  if(pointer.dataset.shape===String(n))return;
+  active=n;
+  pointer.dataset.shape=n;
+  animate();
+}
 function select(n){
   current=n;
-  pointer.dataset.shape=n;
+  showShape(n);
   for(const b of choices)b.setAttribute('aria-pressed',String(+b.dataset.index===n));
   all.setAttribute('aria-pressed',String(n>6));
   statusLine.textContent=names[n];
-  animate();
 }
 select(0);
 for(const b of choices){
   b.addEventListener('click',()=>{
+    desktop.dismiss();
     select(Number(b.dataset.index));
     if(!menu.hidden){gallery(false);all.focus({preventScroll:true});}
   });
@@ -94,7 +100,7 @@ $('expand').onclick=expand;
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
     if(!menu.hidden){gallery(false);all.focus({preventScroll:true})}
-    else if(preview.classList.contains('big'))expand();
+    else if(!desktop.escape() && preview.classList.contains('big'))expand();
   }
   if(e.target.matches('.choice')&&['ArrowRight','ArrowLeft','ArrowUp','ArrowDown'].includes(e.key)){
     e.preventDefault();
@@ -103,22 +109,35 @@ document.addEventListener('keydown',e=>{
     group[(group.indexOf(e.target)+group.length+step)%group.length].focus();
   }
 });
+let lastPoint,touchTimer;
 function rest(){
+  clearTimeout(touchTimer);
+  lastPoint=null;
+  showShape(current);
   surface.classList.remove('live');
   pointer.style.removeProperty('transform');
 }
+const desktop=createDesktop({surface,ru,statusLine,refresh(){
+  if(lastPoint)move(lastPoint);
+}});
 function move(e){
   if(!menu.hidden||!sprite[lastMode].naturalWidth)return;
   const r=surface.getBoundingClientRect(),touch=e.pointerType==='touch';
   let x=e.clientX-r.left,y=e.clientY-r.top;
+  if(x<0||y<0||x>r.width||y>r.height){rest();return}
+  lastPoint={clientX:e.clientX,clientY:e.clientY,pointerType:e.pointerType};
+  showShape(desktop.shape(e.clientX,e.clientY) ?? current);
   if(touch){y=Math.max(26,y-54);x=Math.min(r.width-22,Math.max(20,x))}
   const [hx,hy]=spots[current];
   surface.classList.add('live');
   pointer.style.transform='translate3d('+x+'px,'+y+'px,0) translate('+(-hx*100/32)+'%,'+(-hy*100/32)+'%)';
 }
 surface.addEventListener('pointermove',move);
+surface.addEventListener('pointerenter',e=>{clearTimeout(touchTimer);move(e)});
 surface.addEventListener('pointerdown',e=>{
+  clearTimeout(touchTimer);
   move(e);
+  if(e.target.closest('[data-cursor]'))return;
   const box=surface.getBoundingClientRect();
   const ring=document.createElement('i');
   ring.className='ring';
@@ -127,8 +146,11 @@ surface.addEventListener('pointerdown',e=>{
   surface.append(ring);
   setTimeout(()=>ring.remove(),650);
 });
-surface.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')rest()});
-for(const evt of ['pointerleave','pointercancel'])surface.addEventListener(evt,rest);
+surface.addEventListener('pointerup',e=>{
+  if(e.pointerType==='touch')touchTimer=setTimeout(rest,740);
+});
+surface.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')rest()});
+surface.addEventListener('pointercancel',rest);
 window.addEventListener('blur',rest);
 document.querySelector('.lang').addEventListener('click',e=>{
  if(['#downloads','#install'].includes(location.hash))e.currentTarget.hash=location.hash;
