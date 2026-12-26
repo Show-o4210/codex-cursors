@@ -170,8 +170,8 @@ function createDesktop({surface,ru,statusLine,refresh}){
       if(gesture.type==='note')return dropTarget(x,y)?5:10;
       return gesture.cursor;
     }
-    if(loading!=null)return loading;
     const el=at(x,y)?.closest('[data-cursor]');
+    if(loading!=null&&!panel.contains(el))return loading;
     if(el&&desk.contains(el))return Number(el.dataset.cursor);
   }
   function stroke(e,first){

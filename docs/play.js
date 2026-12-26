@@ -128,7 +128,7 @@ function move(e){
   lastPoint={clientX:e.clientX,clientY:e.clientY,pointerType:e.pointerType};
   showShape(desktop.shape(e.clientX,e.clientY) ?? current);
   if(touch){y=Math.max(26,y-54);x=Math.min(r.width-22,Math.max(20,x))}
-  const [hx,hy]=spots[current];
+  const [hx,hy]=spots[active];
   surface.classList.add('live');
   pointer.style.transform='translate3d('+x+'px,'+y+'px,0) translate('+(-hx*100/32)+'%,'+(-hy*100/32)+'%)';
 }

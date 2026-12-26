@@ -18,11 +18,13 @@
 #play .item.target svg{transform:translateY(-3px)}
 #play .drag-file{position:absolute;transform:translate(-50%,-50%);z-index:1;opacity:.8;pointer-events:none;color:white;text-shadow:0 1px 4px #000a}
 .file-window{position:absolute;width:min(68%,370px);height:min(86%,248px);display:flex;flex-direction:column;box-shadow:0 12px 42px #0e1a3733,0 2px 8px #14244217,0 0 0 1px #fff9;border-radius:17px;color:#202226;background:#fdfdfdf5;backdrop-filter:blur(24px);font:450 13px/1.45 Inter,Arial,sans-serif}
-.file-bar{display:flex;align-items:center;gap:4px;border-bottom:1px solid #0001;padding:6px 8px;background:#e9edf17a;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0}
+.file-bar{display:flex;align-items:center;gap:2px;border-bottom:1px solid #0001;padding:4px 6px;background:#e9edf17a;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0}
 .file-bar strong{flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none}
-#play .file-bar button{width:29px;height:29px;flex:none}
-.file-bar button:hover{background:#0001}
-.file-bar button:last-child:hover{color:#fff;background:#e45b51}
+/* Keep the entire square clickable above the resize handles, including its corners. */
+#play .file-bar button{position:relative;z-index:1;width:34px;height:34px;flex:none;border-radius:0}
+.file-bar button:hover:before{content:"";position:absolute;inset:2px;border-radius:50%;background:#0001;z-index:-1}
+.file-bar button:last-child:hover{color:#fff}
+.file-bar button:last-child:hover:before{background:#e45b51}
 .file-bar svg{pointer-events:none}
 .file-body{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;justify-content:safe center;gap:8px;padding:12px;touch-action:pan-y;overscroll-behavior:contain}
 .file-grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px}
@@ -40,9 +42,10 @@
 .resize{position:absolute;touch-action:none}
 .resize[data-edge="n"],.resize[data-edge="s"]{height:12px;left:13px;right:13px}
 .resize[data-edge="e"],.resize[data-edge="w"]{width:12px;top:13px;bottom:13px}
-.resize[data-edge^="n"]{top:-6px}.resize[data-edge^="s"]{bottom:-6px}
+.resize[data-edge^="n"]{top:-9px}.resize[data-edge^="s"]{bottom:-6px}
 .resize[data-edge$="w"]{left:-6px}.resize[data-edge$="e"]{right:-6px}
 .resize[data-edge="nw"],.resize[data-edge="ne"],.resize[data-edge="sw"],.resize[data-edge="se"]{width:20px;height:20px}
+.resize[data-edge="nw"],.resize[data-edge="ne"]{height:16px}
 .resize[data-edge="se"]:after{content:"";position:absolute;inset:0 7px 7px 0;border-radius:0 0 12px 0;border:solid #5c697944;border-width:0 2px 2px 0}
 @container (max-width:550px) or (max-height:470px){
  #desktop{--tile:68px;--art:40px;--pad:5px;--label:11px}
@@ -51,7 +54,7 @@
 @container (max-width:430px) or (max-height:410px){
  #desktop{inset:58px 9px 72px;--tile:62px;--art:36px;--pad:4px;--label:11px}
  .file-window{border-radius:13px}
- .file-bar{padding:4px;gap:0;font-size:12px}
+ .file-bar{padding:4px;font-size:12px}
  .file-body{padding:7px;gap:4px}
  .file-body p{font-size:11px}
  .file-body textarea{font-size:16px}
