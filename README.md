@@ -4,18 +4,20 @@
 
 Light and dark cursor themes for Windows, macOS and Linux, inspired by Computer Use. Each download includes both colors.
 
-![Black cursors with white outlines on a light background and white cursors with black outlines on a dark background. The last two cursors in each row show the working and busy animations.](./Cursor-Preview.png)
+![Black cursors with white outlines on a light background and white cursors with black outlines on a dark background. The last two cursors in each row show the working and busy animations.](./previews/Cursor-Preview.png)
 
-[Dark preview](./Dark-Preview.png) &nbsp; · &nbsp; [Light preview](./Light-Preview.png)
+[Dark preview](./previews/Dark-Preview.png) &nbsp; · &nbsp; [Light preview](./previews/Light-Preview.png)
 
 ## Downloads
 
-| Platform | Package | Download |
-| --- | --- | --- |
-| Windows 10 and 11 | 17 pointers per scheme, including Location and Person | [Windows ZIP](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-Windows.zip) |
-| Windows 7, 8 and 8.1 | 15 pointers per scheme at 32, 48 and 64 px | [Windows Legacy ZIP](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-Windows-Legacy.zip) |
-| macOS | Two Mousecape themes at 1× and 2× | [macOS ZIP](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-macOS.zip) |
-| Linux | Xcursor themes in eight sizes from 24 to 96 px | [Linux TAR.GZ](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-Linux.tar.gz) |
+| System | Download | Included | Setup |
+| --- | --- | --- | --- |
+| Windows 10 and 11 | [Download ZIP](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-Windows-10-11.zip) | 17 pointers per theme | [Install](#windows) |
+| Windows 7, 8 and 8.1 | [Download ZIP](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-Windows-7-to-8.1.zip) | 15 pointers per theme | [Install](#windows) |
+| macOS | [Download ZIP](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-macOS.zip) | Mousecape, 1× and 2× | [Install](#macos) |
+| Linux | [Download TAR.GZ](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-Linux.tar.gz) | Xcursor, 24 to 96 px | [Install](#linux) |
+
+[View the latest release](https://github.com/silencen0va/codex-cursors/releases/latest)
 
 ## Windows
 
@@ -47,6 +49,6 @@ Select **Computer Use Dark** or **Computer Use Light** in your desktop's cursor 
 
 For compositors that use theme directory names, set `XCURSOR_THEME` to `Computer-Use-Dark` or `Computer-Use-Light`.
 
-### Compatibility checks
+## Compatibility checks
 
 Windows 11 loaded the cursors and rendered the animation frames in both Windows packages. The macOS and Linux packages passed file and frame checks. Installation on those systems and on earlier Windows versions still needs testing.

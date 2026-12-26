@@ -1,0 +1,55 @@
+[Version]
+Signature="$Windows NT$"
+Provider=%Creator%
+
+[DefaultInstall]
+CopyFiles=CursorFiles
+AddReg=CursorScheme
+
+[DestinationDirs]
+CursorFiles=10,"%Folder%"
+
+[CursorScheme]
+HKCU,"Control Panel\Cursors\Schemes","%Theme%",0x00000000,"%10%\%Folder%\arrow.cur,%10%\%Folder%\help.cur,%10%\%Folder%\appstarting.ani,%10%\%Folder%\wait.ani,%10%\%Folder%\crosshair.cur,%10%\%Folder%\ibeam.cur,%10%\%Folder%\nwpen.cur,%10%\%Folder%\no.cur,%10%\%Folder%\sizens.cur,%10%\%Folder%\sizewe.cur,%10%\%Folder%\sizenwse.cur,%10%\%Folder%\sizenesw.cur,%10%\%Folder%\sizeall.cur,%10%\%Folder%\uparrow.cur,%10%\%Folder%\hand.cur"
+
+[CursorFiles]
+arrow.cur
+help.cur
+appstarting.ani
+wait.ani
+crosshair.cur
+ibeam.cur
+nwpen.cur
+no.cur
+sizens.cur
+sizewe.cur
+sizenwse.cur
+sizenesw.cur
+sizeall.cur
+uparrow.cur
+hand.cur
+
+[SourceDisksNames]
+1=%Theme%,,,
+
+[SourceDisksFiles]
+arrow.cur=1
+help.cur=1
+appstarting.ani=1
+wait.ani=1
+crosshair.cur=1
+ibeam.cur=1
+nwpen.cur=1
+no.cur=1
+sizens.cur=1
+sizewe.cur=1
+sizenwse.cur=1
+sizenesw.cur=1
+sizeall.cur=1
+uparrow.cur=1
+hand.cur=1
+
+[Strings]
+Creator="Codex"
+Theme="Computer Use Dark Legacy"
+Folder="Cursors\Computer Use Dark Legacy"

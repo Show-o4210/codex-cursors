@@ -4,18 +4,20 @@
 
 Светлая и тёмная темы курсоров для Windows, macOS и Linux в стиле Computer Use. В каждом архиве есть оба варианта.
 
-![Чёрные курсоры с белой обводкой на светлом фоне и белые с чёрной обводкой на тёмном. В конце каждого ряда показаны обе анимации.](./Cursor-Preview.png)
+![Чёрные курсоры с белой обводкой на светлом фоне и белые с чёрной обводкой на тёмном. В конце каждого ряда показаны обе анимации.](./previews/Cursor-Preview.png)
 
-[Тёмные курсоры](./Dark-Preview.ru.png) &nbsp; · &nbsp; [Светлые курсоры](./Light-Preview.ru.png)
+[Тёмные курсоры](./previews/Dark-Preview.ru.png) &nbsp; · &nbsp; [Светлые курсоры](./previews/Light-Preview.ru.png)
 
 ## Скачать
 
-| Система | Что в архиве | Скачать |
-| --- | --- | --- |
-| Windows 10 и 11 | По 17 указателей, включая выбор места и человека | [Windows ZIP](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-Windows.zip) |
-| Windows 7, 8 и 8.1 | По 15 указателей в размерах 32, 48 и 64 пикселя | [Windows Legacy ZIP](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-Windows-Legacy.zip) |
-| macOS | Две темы Mousecape в масштабах 1× и 2× | [macOS ZIP](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-macOS.zip) |
-| Linux | Темы Xcursor в восьми размерах от 24 до 96 пикселей | [Linux TAR.GZ](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-Linux.tar.gz) |
+| Система | Архив | Что внутри | Инструкция |
+| --- | --- | --- | --- |
+| Windows 10 и 11 | [Скачать ZIP](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-Windows-10-11.zip) | 17 указателей в каждой теме | [Установка](#windows) |
+| Windows 7, 8 и 8.1 | [Скачать ZIP](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-Windows-7-to-8.1.zip) | 15 указателей в каждой теме | [Установка](#windows) |
+| macOS | [Скачать ZIP](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-macOS.zip) | Mousecape, 1× и 2× | [Установка](#macos) |
+| Linux | [Скачать TAR.GZ](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-Linux.tar.gz) | Xcursor, от 24 до 96 пикселей | [Установка](#linux) |
+
+[Все файлы релиза](https://github.com/silencen0va/codex-cursors/releases/latest)
 
 ## Windows
 
@@ -47,6 +49,6 @@ tar -xzf Codex-Cursors-Linux.tar.gz -C "$HOME/.icons"
 
 Если ваше окружение берёт название темы из переменной `XCURSOR_THEME`, укажите `Computer-Use-Dark` или `Computer-Use-Light`.
 
-### Проверка совместимости
+## Проверка совместимости
 
 В Windows 11 проверены указатели и кадры анимаций из обоих пакетов Windows. Для macOS и Linux проверены структура файлов и кадры. Установку на этих системах и на предыдущих версиях Windows ещё предстоит проверить.
