@@ -1,5 +1,7 @@
 # Codex Cursors
 
+**Русский** &nbsp; · &nbsp; [English](./README.en.md)
+
 Две схемы курсоров для Windows в стиле Computer Use. В каждой по 17 указателей. Когда программа работает в фоне, рядом со стрелкой вращается кольцо. В режиме ожидания остаётся только кольцо.
 
 **[Скачать обе схемы в ZIP](https://github.com/silencen0va/codex-cursors/archive/refs/heads/main.zip)**
