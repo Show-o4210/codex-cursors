@@ -1,20 +1,20 @@
 # Codex Cursors
 
-**Русский** &nbsp; · &nbsp; [English](./README.en.md)
+**English** &nbsp; · &nbsp; [Русский](./README.ru.md)
 
-Две схемы курсоров для Windows в стиле Computer Use. В каждой по 17 указателей. Когда программа работает в фоне, рядом со стрелкой вращается кольцо. В режиме ожидания остаётся только кольцо.
+Two Windows cursor schemes inspired by Computer Use. Each includes 17 cursors. A spinning ring appears next to the arrow when an app is working in the background. When the app is busy, the ring replaces the arrow.
 
-**[Скачать обе схемы в ZIP](https://github.com/silencen0va/codex-cursors/archive/refs/heads/main.zip)**
+**[Download both schemes (ZIP)](https://github.com/silencen0va/codex-cursors/archive/refs/heads/main.zip)**
 
-![Чёрные курсоры с белой обводкой на светлом фоне и белые с чёрной обводкой на тёмном. В конце каждого ряда показаны обе анимации.](./Cursor-Preview.png)
+![Black cursors with white outlines on a light background and white cursors with black outlines on a dark background. The last two cursors in each row show the working and busy animations.](./Cursor-Preview.png)
 
-[Все 17 тёмных курсоров](./Dark-Preview.png) &nbsp; · &nbsp; [Все 17 светлых курсоров](./Light-Preview.png)
+[View all 17 dark cursors](./Dark-Preview.png) &nbsp; · &nbsp; [View all 17 light cursors](./Light-Preview.png)
 
-## Установка
+## Installation
 
-1. Распакуйте архив целиком. Откройте папку `Computer Use Dark` для чёрных курсоров или `Computer Use Light` для белых.
-2. Щёлкните правой кнопкой мыши по `Install.inf` и выберите **Установить**. Если в Windows 11 этого пункта нет, сначала нажмите **Показать дополнительные параметры**.
-3. Нажмите <kbd>Win</kbd> + <kbd>R</kbd>, введите `main.cpl` и нажмите <kbd>Enter</kbd>.
-4. На вкладке **Указатели** выберите название установленной схемы в списке **Схема** и нажмите **Применить**.
+1. Extract the entire ZIP file. Open `Computer Use Dark` for black cursors or `Computer Use Light` for white cursors.
+2. Right-click `Install.inf` and choose **Install**. On Windows 11, you may need to select **Show more options** first.
+3. Press <kbd>Win</kbd> + <kbd>R</kbd>, type `main.cpl` and press <kbd>Enter</kbd>.
+4. Open the **Pointers** tab. Choose the scheme you installed from the **Scheme** list and click **Apply**.
 
-Чтобы установить обе схемы, повторите второй шаг в другой папке. Переключаться между ними и возвращать прежние курсоры можно на вкладке **Указатели**.
+To install both schemes, repeat step 2 in the other folder. You can switch between them or restore your previous scheme on the **Pointers** tab.
