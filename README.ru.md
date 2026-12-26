@@ -2,7 +2,9 @@
 
 [English](./README.md) &nbsp; · &nbsp; **Русский**
 
-Светлая и тёмная темы курсоров для Windows, macOS и Linux в стиле Computer Use. В каждом архиве есть оба варианта.
+Бесплатные курсоры в стиле Computer Use из OpenAI Codex. В каждом архиве есть обе темы — светлая и тёмная.
+
+**[Примерить все 17 курсоров в браузере](https://silencen0va.github.io/codex-cursors/ru/)** &nbsp; · &nbsp; [Скачать для Windows, macOS или Linux](#скачать)
 
 ![Чёрные курсоры с белой обводкой на светлом фоне и белые с чёрной обводкой на тёмном. В конце каждого ряда показаны обе анимации.](./previews/Cursor-Preview.png)
 

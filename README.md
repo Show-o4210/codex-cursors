@@ -2,7 +2,9 @@
 
 **English** &nbsp; · &nbsp; [Русский](./README.ru.md)
 
-Light and dark cursor themes for Windows, macOS and Linux, inspired by Computer Use. Each download includes both colors.
+Free mouse cursors inspired by Computer Use in OpenAI Codex. Each download includes light and dark themes for your desktop.
+
+**[Try all 17 cursors in your browser](https://silencen0va.github.io/codex-cursors/)** &nbsp; · &nbsp; [Download for Windows, macOS or Linux](#downloads)
 
 ![Black cursors with white outlines on a light background and white cursors with black outlines on a dark background. The last two cursors in each row show the working and busy animations.](./previews/Cursor-Preview.png)
 
