@@ -2,19 +2,51 @@
 
 [English](./README.md) &nbsp; · &nbsp; **Русский**
 
-Две схемы курсоров для Windows в стиле Computer Use. В каждой по 17 указателей. Когда программа работает в фоне, рядом со стрелкой вращается кольцо. В режиме ожидания остаётся только кольцо.
-
-**[Скачать обе схемы в ZIP](https://github.com/silencen0va/codex-cursors/archive/refs/heads/main.zip)**
+Светлая и тёмная темы курсоров для Windows, macOS и Linux в стиле Computer Use. В каждом архиве есть оба варианта.
 
 ![Чёрные курсоры с белой обводкой на светлом фоне и белые с чёрной обводкой на тёмном. В конце каждого ряда показаны обе анимации.](./Cursor-Preview.png)
 
-[Все 17 тёмных курсоров](./Dark-Preview.ru.png) &nbsp; · &nbsp; [Все 17 светлых курсоров](./Light-Preview.ru.png)
+[Тёмные курсоры](./Dark-Preview.ru.png) &nbsp; · &nbsp; [Светлые курсоры](./Light-Preview.ru.png)
 
-## Установка
+## Скачать
 
-1. Распакуйте архив целиком. Откройте папку `Computer Use Dark` для чёрных курсоров или `Computer Use Light` для белых.
+| Система | Что в архиве | Скачать |
+| --- | --- | --- |
+| Windows 10 и 11 | По 17 указателей, включая выбор места и человека | [Windows ZIP](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-Windows.zip) |
+| Windows 7, 8 и 8.1 | По 15 указателей в размерах 32, 48 и 64 пикселя | [Windows Legacy ZIP](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-Windows-Legacy.zip) |
+| macOS | Две темы Mousecape в масштабах 1× и 2× | [macOS ZIP](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-macOS.zip) |
+| Linux | Темы Xcursor в восьми размерах от 24 до 96 пикселей | [Linux TAR.GZ](https://github.com/silencen0va/codex-cursors/raw/refs/heads/main/downloads/Codex-Cursors-Linux.tar.gz) |
+
+## Windows
+
+1. Распакуйте архив целиком. Для чёрных курсоров откройте папку со словом **Dark** в названии, для белых выберите **Light**. В версиях для Windows 7, 8 и 8.1 к названию добавлено `Legacy`.
 2. Щёлкните правой кнопкой мыши по `Install.inf` и выберите **Установить**. Если в Windows 11 этого пункта нет, сначала нажмите **Показать дополнительные параметры**.
 3. Нажмите <kbd>Win</kbd> + <kbd>R</kbd>, введите `main.cpl` и нажмите <kbd>Enter</kbd>.
 4. На вкладке **Указатели** выберите название установленной схемы в списке **Схема** и нажмите **Применить**.
 
 Чтобы установить обе схемы, повторите второй шаг в другой папке. Переключаться между ними и возвращать прежние курсоры можно на вкладке **Указатели**.
+
+## macOS
+
+1. Установите [Mousecape](https://github.com/alexzielenski/Mousecape/releases) или совместимую сборку для вашего Mac.
+2. Распакуйте ZIP и откройте в Mousecape файл `Computer Use Dark.cape` или `Computer Use Light.cape`.
+3. В библиотеке Mousecape щёлкните правой кнопкой по добавленной теме и выберите **Apply**.
+
+В темы включены [дополнительные имена указателей для macOS 26](https://github.com/alexzielenski/Mousecape/issues/287). Поддержка зависит от версии macOS и сборки Mousecape. Некоторые приложения используют собственные курсоры.
+
+## Linux
+
+Пакет подходит для X11 и тех окружений Wayland, которые поддерживают темы [Xcursor](https://xorg.freedesktop.org/releases/X11R7.5/doc/man/man3/Xcursor.3.html). Откройте терминал в папке со скачанным архивом и выполните команды.
+
+```sh
+mkdir -p "$HOME/.icons"
+tar -xzf Codex-Cursors-Linux.tar.gz -C "$HOME/.icons"
+```
+
+В настройках курсоров выберите **Computer Use Dark** или **Computer Use Light**. В GNOME Tweaks откройте раздел **Внешний вид**. В KDE Plasma найдите [Курсоры](https://docs.kde.org/stable_kf6/en/plasma-workspace/kcontrol/cursortheme/) в параметрах системы. Если в отдельном приложении остался прежний курсор, перезапустите его.
+
+Если ваше окружение берёт название темы из переменной `XCURSOR_THEME`, укажите `Computer-Use-Dark` или `Computer-Use-Light`.
+
+### Проверка совместимости
+
+В Windows 11 проверены указатели и кадры анимаций из обоих пакетов Windows. Для macOS и Linux проверены структура файлов и кадры. Установку на этих системах и на предыдущих версиях Windows ещё предстоит проверить.
