@@ -1,6 +1,6 @@
 # Codex Cursors
 
-[English](./README.md) &nbsp; · &nbsp; **Русский**
+[English](./README.md) &nbsp; · &nbsp; **Русский** &nbsp; · &nbsp; [简体中文](./README.zh-CN.md)
 
 Бесплатные курсоры в стиле Computer Use из OpenAI Codex. В каждом архиве есть обе темы — светлая и тёмная.
 

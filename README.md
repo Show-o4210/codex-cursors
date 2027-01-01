@@ -1,6 +1,6 @@
 # Codex Cursors
 
-**English** &nbsp; · &nbsp; [Русский](./README.ru.md)
+**English** &nbsp; · &nbsp; [Русский](./README.ru.md) &nbsp; · &nbsp; [简体中文](./README.zh-CN.md)
 
 Free mouse cursors inspired by Computer Use in OpenAI Codex. Each download includes light and dark themes for your desktop.
 
