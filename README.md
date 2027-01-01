@@ -1,76 +1,45 @@
-# Codex Cursors
+# Codex Pulse
 
-**English** &nbsp; · &nbsp; [Русский](./README.ru.md) &nbsp; · &nbsp; [简体中文](./README.zh-CN.md)
+**简体中文** · [English](./README.en.md) · [Русский](./README.ru.md)
 
-## Pulse · Windows x64
+**仅支持 Windows 10 / 11 x64。** Pulse 把 Codex Computer Use 风格的黑色箭头和蓝色柔光带到桌面。待机时光晕缓缓呼吸，按住左键时和指针一起缩小，松手后轻轻回弹。
 
-This fork adds a soft blue glow that breathes at rest and contracts with the pointer on click. [See the animation and setup guide](./pulse/README.md).
+![高刷版动效演示。左侧指针移动、单击和长按，右侧同步显示鼠标左键状态、指针缩放比例和最近三秒的变化曲线。](./pulse/docs/pulse.gif)
 
-**[High refresh](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-High-Refresh-Windows-x64.zip)** (17 cursors, Python for setup) · [Desktop app](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip) · [Offline preview](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Offline.zip)
+高刷版每 **2.8 秒**呼吸一次。按下约 **86 毫秒**后，指针缩到原来的 **94.2%**，松手后约 **300 毫秒**回稳。GIF 按程序参数放大渲染，右侧曲线记录最近三秒的指针大小。
 
-Based on [Codex Cursors by silencen0va](https://github.com/silencen0va/codex-cursors). The original themes and downloads are below.
+## 下载
 
-## Original themes
+| 版本 | 用途 | 使用方式 |
+| --- | --- | --- |
+| **[高刷版](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-High-Refresh-Windows-x64.zip)** | 日常使用整套 17 种系统指针 | 首次安装需要 Python 3，详见[下方步骤](#安装高刷版) |
+| [独立桌面版](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip) | 临时启用柔光，或调节亮度、扩散范围和呼吸节奏 | 解压后打开 `Codex Pulse.exe`，点击“开启桌面效果” |
+| [离线预览](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Offline.zip) | 先在浏览器里试手感，保持系统指针不变 | 完整解压，用 Edge 或 Chrome 打开 `index.html` |
 
-Free mouse cursors inspired by Computer Use in OpenAI Codex. Each download includes light and dark themes for your desktop.
+高刷版由 Windows 绘制指针，另用可穿透点击的透明窗口绘制光晕。15 种指针响应左键，另外两种保留“忙”和“后台运行”的转圈动画。离线预览导出的 `Pulse.ini` 只用于独立桌面版。
 
-**[Try all 17 cursors in your browser](https://silencen0va.github.io/codex-cursors/)** &nbsp; · &nbsp; [Download for Windows, macOS or Linux](#downloads)
+## 安装高刷版
 
-![Black cursors with white outlines on a light background and white cursors with black outlines on a dark background. The last two cursors in each row show the working and busy animations.](./previews/Cursor-Preview.png)
+两个桌面程序均未签名，请勿同时运行。**如果已经启用了 Codex Pulse Native 方案**，先退出旧助手，再双击 `Soft\PulseSoft.exe` 即可。
 
-[Dark preview](./previews/Dark-Preview.png) &nbsp; · &nbsp; [Light preview](./previews/Light-Preview.png)
+首次安装时，请先选用一个有名称、17 项指针文件齐全的 Windows 方案。完整解压高刷包，保留解压目录，在该目录打开 PowerShell。逐条执行以下命令，遇到错误请停止。
 
-## Downloads
-
-| System | Download | Included | Setup |
-| --- | --- | --- | --- |
-| Windows 10 and 11 | [Download ZIP](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-Windows-10-11.zip) | 17 pointers per theme | [Install](#windows) |
-| Windows 7, 8 and 8.1 | [Download ZIP](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-Windows-7-to-8.1.zip) | 15 pointers per theme | [Install](#windows) |
-| macOS | [Download ZIP](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-macOS.zip) | Mousecape, 1× and 2× | [Install](#macos) |
-| Linux | [Download TAR.GZ](https://github.com/silencen0va/codex-cursors/releases/latest/download/Codex-Cursors-Linux.tar.gz) | Xcursor, 24 to 96 px | [Install](#linux) |
-
-[View the latest release](https://github.com/silencen0va/codex-cursors/releases/latest)
-
-## License
-
-The [Codex Cursors License](./LICENSE) covers the artwork, animations, theme packages and original website code. You can use and modify them without asking. To share the original or a modified version, distribute it for free and credit **Codex Cursors by silencen0va**. Keeping the included `LICENSE.txt` is enough.
-
-You may include the cursors in free apps. You may not sell them or include them in paid apps, bundles or subscriptions.
-
-We now offer both v1.0.0 and v1.0.1 under these terms. If you received a copy under MIT-0, you keep the rights that came with it.
-
-The website uses Inter under the [SIL Open Font License 1.1](./docs/assets/Inter-LICENSE.txt).
-
-## Windows
-
-1. Extract the entire ZIP. Open the **Dark** folder for black cursors or **Light** for white cursors. The Windows 7, 8 and 8.1 folders also have `Legacy` in their names.
-2. Right-click `Install.inf` and choose **Install**. On Windows 11, you may need to select **Show more options** first.
-3. Press <kbd>Win</kbd> + <kbd>R</kbd>, type `main.cpl` and press <kbd>Enter</kbd>.
-4. Open the **Pointers** tab. Choose the scheme you installed from the **Scheme** list and click **Apply**.
-
-To install both schemes, repeat step 2 in the other folder. You can switch between them or restore your previous scheme on the **Pointers** tab.
-
-## macOS
-
-1. Install [Mousecape](https://github.com/alexzielenski/Mousecape/releases) or a compatible version for your Mac.
-2. Extract the ZIP and open `Computer Use Dark.cape` or `Computer Use Light.cape` with Mousecape.
-3. In the Mousecape library, right-click the imported theme and choose **Apply**.
-
-The themes include [additional cursor names for macOS 26](https://github.com/alexzielenski/Mousecape/issues/287). Support depends on the Mousecape build and macOS version. Some apps draw their own pointers.
-
-## Linux
-
-Use the [Xcursor](https://xorg.freedesktop.org/releases/X11R7.5/doc/man/man3/Xcursor.3.html) package on X11 or a Wayland desktop that supports Xcursor themes. Run these commands in the folder where you saved the archive.
-
-```sh
-mkdir -p "$HOME/.icons"
-tar -xzf Codex-Cursors-Linux.tar.gz -C "$HOME/.icons"
+```powershell
+python ./verify.py
+python ./scheme.py backup
+python ./scheme.py install
+Start-Process -FilePath './Soft/PulseSoft.exe' -WindowStyle Hidden
 ```
 
-Select **Computer Use Dark** or **Computer Use Light** in your desktop's cursor settings. In GNOME Tweaks, look under **Appearance**. In KDE Plasma, search for [Cursors](https://docs.kde.org/stable_kf6/en/plasma-workspace/kcontrol/cursortheme/) in System Settings. If an app still shows the old pointer, restart it.
+第二步会将原方案保存到本机的 `previous.json`，请保留这份备份。第三步会切换当前用户的系统指针。
 
-For compositors that use theme directory names, set `XCURSOR_THEME` to `Computer-Use-Dark` or `Computer-Use-Light`.
+- **暂停或退出**　右键托盘图标可暂停回弹或退出助手。退出后仍使用 Pulse 原生方案。
+- **恢复原指针**　退出助手后，在备份所在目录运行 `python ./scheme.py restore`，也可以运行 `main.cpl` 手动切换方案。
 
-## Compatibility checks
+[高刷版设置与登录启动](./pulse/high-refresh/README.md#简体中文) · [独立桌面版使用说明](./pulse/desktop/使用说明.txt) · [从源码构建](./pulse/README.md#build-from-source)
 
-Windows 11 loaded the cursors and rendered the animation frames in both Windows packages. The macOS and Linux packages passed file and frame checks. Installation on those systems and on earlier Windows versions still needs testing.
+## 来源与许可
+
+Pulse 是由 [Show-o4210](https://github.com/Show-o4210) 维护的非官方项目。常规箭头由几何模型生成，另外 16 种指针改自 [Codex Cursors by silencen0va](https://github.com/silencen0va/codex-cursors)。分发原项目素材及其修改版时，请保留署名并免费提供，详见[许可证](./LICENSE)。
+
+需要原版浅色、深色主题或 macOS、Linux 指针，请查看[上游主题与安装指南](./README.zh-CN.md)。

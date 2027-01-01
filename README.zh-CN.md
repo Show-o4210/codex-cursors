@@ -1,14 +1,8 @@
-# Codex Cursors
+# Codex Cursors · 原版指针主题
 
-[English](./README.md) &nbsp; · &nbsp; [Русский](./README.ru.md) &nbsp; · &nbsp; **简体中文**
+[返回 Pulse 中文首页](./README.md) · [English](./README.en.md) · [Русский](./README.ru.md)
 
-## Pulse · Windows x64
-
-这个分支加入了蓝色呼吸光晕。按下左键时，指针和光晕一起缩小，松开时轻轻回弹。[查看动效与安装说明](./pulse/README.md#简体中文)
-
-**[下载高刷版](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-High-Refresh-Windows-x64.zip)**（17 种指针，安装需 Python） · [独立桌面版](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip) · [离线预览](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Offline.zip)
-
-基于 [Codex Cursors by silencen0va](https://github.com/silencen0va/codex-cursors) 制作。下方保留原作者的主题和下载入口。
+本页保留 [Codex Cursors by silencen0va](https://github.com/silencen0va/codex-cursors) 的原版下载与安装指南。带呼吸光晕和点击回弹的 [Codex Pulse](./README.md) 仅支持 Windows 10 / 11 x64。
 
 ## 原版主题
 

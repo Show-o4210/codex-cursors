@@ -1,14 +1,21 @@
-# Codex Cursors
+# Codex Pulse
 
-[English](./README.md) &nbsp; · &nbsp; **Русский** &nbsp; · &nbsp; [简体中文](./README.zh-CN.md)
+[简体中文](./README.md) · [English](./README.en.md) · **Русский**
 
-## Pulse · Windows x64
+**Только для Windows 10 и 11 x64.** Вокруг курсора мягко пульсирует синее свечение. При нажатии левой кнопки мыши курсор и свечение уменьшаются, а при отпускании плавно возвращаются к исходному размеру.
 
-В этом форке у курсора появилось мягкое пульсирующее синее свечение. При нажатии левой кнопки мыши курсор и свечение уменьшаются, а при отпускании плавно возвращаются к исходному размеру. [Анимация и инструкция по установке на английском и китайском](./pulse/README.md).
+![Демонстрация Pulse с графиком изменения размера курсора при щелчке и удержании кнопки](./pulse/docs/pulse.gif)
 
 **[Версия для высокой частоты обновления](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-High-Refresh-Windows-x64.zip)** (17 курсоров, для установки нужен Python) · [Приложение для Windows](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip) · [Автономный просмотр](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Offline.zip)
 
-Основано на [Codex Cursors by silencen0va](https://github.com/silencen0va/codex-cursors). Ниже приведены исходные темы и ссылки на скачивание.
+На графике показано изменение размера курсора за последние три секунды. Анимация создана по параметрам версии для высокой частоты обновления. Автономный просмотр работает в браузере и не меняет системный курсор.
+
+[Установка и восстановление](./pulse/high-refresh/README.md) · [Сборка из исходного кода](./pulse/README.md#build-from-source)
+
+На основе [Codex Cursors by silencen0va](https://github.com/silencen0va/codex-cursors). Темы для macOS и Linux доступны в исходном проекте. Pulse поддерживает только Windows.
+
+<details>
+<summary>Исходные темы Codex Cursors, загрузки и лицензия</summary>
 
 ## Исходные темы
 
@@ -74,3 +81,5 @@ tar -xzf Codex-Cursors-Linux.tar.gz -C "$HOME/.icons"
 ## Проверка совместимости
 
 В Windows 11 проверены указатели и кадры анимаций из обоих пакетов Windows. Для macOS и Linux проверены структура файлов и кадры. Установку на этих системах и на предыдущих версиях Windows ещё предстоит проверить.
+
+</details>

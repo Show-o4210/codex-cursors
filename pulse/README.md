@@ -1,18 +1,10 @@
 # Codex Pulse
 
-[简体中文](#简体中文) · [Build from source](#build-from-source) · [Original themes](../README.md)
+[返回中文首页](../README.md) · [English](#english) · [从源码构建](#build-from-source) · [上游原版主题](../README.zh-CN.md)
 
-![Black arrow with blue breathing glow and click feedback](./docs/pulse.png)
+**桌面功能仅支持 Windows 10 / 11 x64。** 下图按高刷版参数放大渲染，曲线显示最近三秒的指针缩放比例。
 
-Pulse adds a soft blue glow and left-click feedback to the Windows cursor. The glow fades into the background, shrinks with the pointer while you hold the button, then springs back on release. The animation above illustrates the effect.
-
-| Download | What to open | What it changes |
-| --- | --- | --- |
-| [High refresh](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-High-Refresh-Windows-x64.zip) | Follow the [setup guide](./high-refresh/README.md). Windows x64 and Python 3 are required for setup. | Installs a per-user scheme with 17 roles. The tray helper animates 15 roles and preserves both busy indicators. |
-| [Desktop app](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip) | Extract the ZIP and launch `Codex Pulse.exe`. | Preview in the window. Click “开启桌面效果” to enable the glow. The checkbox also replaces the normal arrow temporarily. Click “停止桌面效果” before changing schemes. |
-| [Offline preview](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Offline.zip) | Extract the ZIP and open `index.html` in Edge or Chrome. | Adjust the glow and click response in your browser. The page leaves system settings alone. |
-
-The downloads are free. Both Windows programs are unsigned and have a Chinese interface. Run one at a time. The offline editor can export `Pulse.ini` for the **desktop app**. Put it beside the executable and restart the app. The high-refresh helper uses its own timing.
+![Pulse 待机呼吸、按下缩小和松手回弹](./docs/pulse.gif)
 
 ## 简体中文
 
@@ -22,6 +14,18 @@ The downloads are free. Both Windows programs are unsigned and have a Chinese in
 - **[独立桌面版](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip)** 无需安装。双击 `Codex Pulse.exe` 先在窗口内试用，再点“开启桌面效果”。勾选替换选项可暂时使用黑色箭头。将离线预览导出的 `Pulse.ini` 放在程序旁，重启程序后生效。[详细说明](./desktop/使用说明.txt)
 
 两个程序均未签名，请分别运行。切换鼠标方案前先退出程序。如果进程意外结束后指针没有恢复，按 Win + R 运行 `main.cpl`，在“指针”选项卡重新应用原方案。
+
+## English
+
+**The desktop apps support Windows 10 and 11 x64 only.** The GIF illustrates the high-refresh edition. The graph shows the cursor scale over the last three seconds.
+
+| Download | What to open | What it changes |
+| --- | --- | --- |
+| [High refresh](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-High-Refresh-Windows-x64.zip) | Follow the [setup guide](./high-refresh/README.md#first-setup). Windows x64 and Python 3 are required for setup. | Installs a per-user scheme with 17 roles. The tray helper animates 15 roles and preserves both busy indicators. |
+| [Desktop app](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip) | Extract the ZIP and launch `Codex Pulse.exe`. | Preview in the window. Click “开启桌面效果” to enable the glow. The checkbox also replaces the normal arrow temporarily. Click “停止桌面效果” before changing schemes. |
+| [Offline preview](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Offline.zip) | Extract the ZIP and open `index.html` in Edge or Chrome. | Adjust the glow and click response in your browser. The page leaves system settings alone. |
+
+The downloads are free. Both Windows programs are unsigned and have a Chinese interface. Run one at a time. The offline editor can export `Pulse.ini` for the **desktop app**. Put it beside the executable and restart the app. The high-refresh helper uses its own timing.
 
 ## Build from source
 
