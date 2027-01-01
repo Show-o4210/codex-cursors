@@ -23,7 +23,11 @@ Free mouse cursors inspired by Computer Use in OpenAI Codex. Each download inclu
 
 ## License
 
-[MIT No Attribution (MIT-0)](./LICENSE) covers the cursor artwork, animations, downloadable themes (including v1.0.0), and the website's original code. You can modify the cursors, share or sell original or modified copies, and bundle them with open-source or commercial apps. You don't need to ask permission or give credit.
+The [Codex Cursors License](./LICENSE) covers the artwork, animations, theme packages and original website code. You can use and modify them without asking. To share the original or a modified version, distribute it for free and credit **Codex Cursors by silencen0va**. Keeping the included `LICENSE.txt` is enough.
+
+You may include the cursors in free apps. You may not sell them or include them in paid apps, bundles or subscriptions.
+
+These terms apply from v1.0.1. [Earlier MIT-0 permissions](https://github.com/silencen0va/codex-cursors/blob/26f060580494a7b466036ce0896f83a52e44bf1f/LICENSE) for v1.0.0 remain in effect.
 
 The website uses Inter under the [SIL Open Font License 1.1](./docs/assets/Inter-LICENSE.txt).
 

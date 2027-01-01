@@ -23,7 +23,11 @@
 
 ## 许可证
 
-指针图像、动画、可下载的主题包（包括 v1.0.0）和网站的原创代码均采用 [MIT No Attribution (MIT-0) 许可证](./LICENSE)。你可以修改指针，分发或销售原版和修改版，也可以将它们打包到开源或商业应用中。无需事先征得许可，也无需署名。
+[Codex Cursors 许可证](./LICENSE) 适用于指针图像、动画、主题包和网站的原创代码。你可以直接使用和修改这些内容，无需事先征得许可。分发原版或修改版时，必须免费提供并注明 **Codex Cursors by silencen0va**。保留压缩包内的 `LICENSE.txt` 即可满足署名要求。
+
+可以将指针打包到免费应用中。不得出售指针，也不得将其纳入付费应用、付费套装或订阅服务。
+
+上述条款从 v1.0.1 起适用。v1.0.0 已授予的 [MIT-0 许可](https://github.com/silencen0va/codex-cursors/blob/26f060580494a7b466036ce0896f83a52e44bf1f/LICENSE) 仍然有效。
 
 网站使用的 Inter 字体遵循 [SIL Open Font License 1.1](./docs/assets/Inter-LICENSE.txt)。
 
