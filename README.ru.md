@@ -2,6 +2,16 @@
 
 [English](./README.md) &nbsp; · &nbsp; **Русский** &nbsp; · &nbsp; [简体中文](./README.zh-CN.md)
 
+## Pulse · Windows x64
+
+В этом форке у курсора появилось мягкое пульсирующее синее свечение. При нажатии левой кнопки мыши курсор и свечение уменьшаются, а при отпускании плавно возвращаются к исходному размеру. [Анимация и инструкция по установке на английском и китайском](./pulse/README.md).
+
+**[Версия для высокой частоты обновления](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-High-Refresh-Windows-x64.zip)** (17 курсоров, для установки нужен Python) · [Приложение для Windows](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip) · [Автономный просмотр](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Offline.zip)
+
+Основано на [Codex Cursors by silencen0va](https://github.com/silencen0va/codex-cursors). Ниже приведены исходные темы и ссылки на скачивание.
+
+## Исходные темы
+
 Бесплатные курсоры в стиле Computer Use из OpenAI Codex. В каждом архиве есть обе темы — светлая и тёмная.
 
 **[Примерить все 17 курсоров в браузере](https://silencen0va.github.io/codex-cursors/ru/)** &nbsp; · &nbsp; [Скачать для Windows, macOS или Linux](#скачать)

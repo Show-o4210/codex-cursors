@@ -2,6 +2,16 @@
 
 [English](./README.md) &nbsp; · &nbsp; [Русский](./README.ru.md) &nbsp; · &nbsp; **简体中文**
 
+## Pulse · Windows x64
+
+这个分支加入了蓝色呼吸光晕。按下左键时，指针和光晕一起缩小，松开时轻轻回弹。[查看动效与安装说明](./pulse/README.md#简体中文)
+
+**[下载高刷版](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-High-Refresh-Windows-x64.zip)**（17 种指针，安装需 Python） · [独立桌面版](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip) · [离线预览](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Offline.zip)
+
+基于 [Codex Cursors by silencen0va](https://github.com/silencen0va/codex-cursors) 制作。下方保留原作者的主题和下载入口。
+
+## 原版主题
+
 这是一套免费鼠标指针，设计灵感来自 OpenAI Codex 的 Computer Use 功能。每个下载包都包含浅色和深色两套桌面指针主题。
 
 **[在浏览器中试用全部 17 款指针](https://silencen0va.github.io/codex-cursors/)** &nbsp; · &nbsp; [下载 Windows、macOS 或 Linux 版](#下载)

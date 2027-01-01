@@ -2,6 +2,16 @@
 
 **English** &nbsp; · &nbsp; [Русский](./README.ru.md) &nbsp; · &nbsp; [简体中文](./README.zh-CN.md)
 
+## Pulse · Windows x64
+
+This fork adds a soft blue glow that breathes at rest and contracts with the pointer on click. [See the animation and setup guide](./pulse/README.md).
+
+**[High refresh](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-High-Refresh-Windows-x64.zip)** (17 cursors, Python for setup) · [Desktop app](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Windows-x64.zip) · [Offline preview](https://github.com/Show-o4210/codex-cursors/raw/refs/heads/main/pulse/downloads/Codex-Pulse-Offline.zip)
+
+Based on [Codex Cursors by silencen0va](https://github.com/silencen0va/codex-cursors). The original themes and downloads are below.
+
+## Original themes
+
 Free mouse cursors inspired by Computer Use in OpenAI Codex. Each download includes light and dark themes for your desktop.
 
 **[Try all 17 cursors in your browser](https://silencen0va.github.io/codex-cursors/)** &nbsp; · &nbsp; [Download for Windows, macOS or Linux](#downloads)

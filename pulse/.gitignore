@@ -1,0 +1,14 @@
+/dist/
+Pulse.ini
+*.user
+.vs/
+/high-refresh/Native/
+/high-refresh/Soft/
+/high-refresh/previous*.json
+/high-refresh/__pycache__/
+/high-refresh/*.lnk
+/high-refresh/*.reg
+/high-refresh/*.exe
+/high-refresh/*.cur
+/high-refresh/*.ani
+/high-refresh/*.frames
