@@ -27,7 +27,7 @@ The [Codex Cursors License](./LICENSE) covers the artwork, animations, theme pac
 
 You may include the cursors in free apps. You may not sell them or include them in paid apps, bundles or subscriptions.
 
-These terms apply from v1.0.1. [Earlier MIT-0 permissions](https://github.com/silencen0va/codex-cursors/blob/26f060580494a7b466036ce0896f83a52e44bf1f/LICENSE) for v1.0.0 remain in effect.
+We now offer both v1.0.0 and v1.0.1 under these terms. If you received a copy under MIT-0, you keep the rights that came with it.
 
 The website uses Inter under the [SIL Open Font License 1.1](./docs/assets/Inter-LICENSE.txt).
 

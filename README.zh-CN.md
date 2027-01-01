@@ -27,7 +27,7 @@
 
 可以将指针打包到免费应用中。不得出售指针，也不得将其纳入付费应用、付费套装或订阅服务。
 
-上述条款从 v1.0.1 起适用。v1.0.0 已授予的 [MIT-0 许可](https://github.com/silencen0va/codex-cursors/blob/26f060580494a7b466036ce0896f83a52e44bf1f/LICENSE) 仍然有效。
+目前，v1.0.0 和 v1.0.1 均按上述条款提供。如果你已按 MIT-0 许可证获得副本，你仍保留该许可证授予的权利。
 
 网站使用的 Inter 字体遵循 [SIL Open Font License 1.1](./docs/assets/Inter-LICENSE.txt)。
 
