@@ -21,6 +21,12 @@ Free mouse cursors inspired by Computer Use in OpenAI Codex. Each download inclu
 
 [View the latest release](https://github.com/silencen0va/codex-cursors/releases/latest)
 
+## License
+
+[MIT No Attribution (MIT-0)](./LICENSE) covers the cursor artwork, animations, downloadable themes (including v1.0.0), and the website's original code. You can modify the cursors, share or sell original or modified copies, and bundle them with open-source or commercial apps. You don't need to ask permission or give credit.
+
+The website uses Inter under the [SIL Open Font License 1.1](./docs/assets/Inter-LICENSE.txt).
+
 ## Windows
 
 1. Extract the entire ZIP. Open the **Dark** folder for black cursors or **Light** for white cursors. The Windows 7, 8 and 8.1 folders also have `Legacy` in their names.

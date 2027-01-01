@@ -21,6 +21,12 @@
 
 [查看最新版本](https://github.com/silencen0va/codex-cursors/releases/latest)
 
+## 许可证
+
+指针图像、动画、可下载的主题包（包括 v1.0.0）和网站的原创代码均采用 [MIT No Attribution (MIT-0) 许可证](./LICENSE)。你可以修改指针，分发或销售原版和修改版，也可以将它们打包到开源或商业应用中。无需事先征得许可，也无需署名。
+
+网站使用的 Inter 字体遵循 [SIL Open Font License 1.1](./docs/assets/Inter-LICENSE.txt)。
+
 ## Windows
 
 1. 完整解压 ZIP 文件。要使用黑色指针，请打开 **Dark** 文件夹。要使用白色指针，请打开 **Light** 文件夹。Windows 7、8 和 8.1 版的文件夹名称中还带有 `Legacy`。
